@@ -1,0 +1,43 @@
+{
+  "phase1_complete": true,
+  "platform": "Kaggle",
+  "completed_at": "2026-05-31 13:07:12",
+  "split_ratio": "70% / 15% / 15%",
+  "datasets": {
+    "classification": "/kaggle/input/datasets/leftin/fruit-ripeness-unripe-ripe-and-rotten",
+    "detection": "/kaggle/input/datasets/henningheyen/lvis-fruits-and-vegetables-dataset/LVIS_Fruits_And_Vegetables"
+  },
+  "classes": {
+    "classification": [
+      "ripe",
+      "unripe",
+      "overripe"
+    ],
+    "detection": "LVIS 63 fruit/veg classes"
+  },
+  "processed_counts": {
+    "classification": {
+      "train": {
+        "ripe": 3318,
+        "unripe": 3721,
+        "overripe": 4312
+      },
+      "val": {
+        "ripe": 711,
+        "unripe": 797,
+        "overripe": 924
+      },
+      "test": {
+        "ripe": 711,
+        "unripe": 798,
+        "overripe": 925
+      }
+    },
+    "detection": {
+      "train": 6721,
+      "val": 1500,
+      "test": 1500
+    }
+  },
+  "next_phase": "Phase 2 \u2014 Model Training"
+}

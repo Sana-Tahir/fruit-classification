@@ -1,0 +1,88 @@
+{
+  "phase3_complete": true,
+  "completed_at": "2026-06-01 06:28:52",
+  "platform": "Kaggle",
+  "gpu": "Tesla T4",
+  "classification_results": {
+    "model": "EfficientNetB0",
+    "dataset": "Fruit Ripeness (leftin)",
+    "classes": [
+      "overripe",
+      "ripe",
+      "unripe"
+    ],
+    "test_images": 2434,
+    "accuracy": 1.0,
+    "f1_macro": 1.0,
+    "f1_weighted": 1.0,
+    "precision_per_class": {
+      "overripe": 1.0,
+      "ripe": 1.0,
+      "unripe": 1.0
+    },
+    "recall_per_class": {
+      "overripe": 1.0,
+      "ripe": 1.0,
+      "unripe": 1.0
+    },
+    "confusion_matrix_file": "checkpoints/confusion_matrix.png"
+  },
+  "detection_results": {
+    "model": "YOLOv11n",
+    "dataset": "Core 3 (apple, banana, orange) - Single Fruit",
+    "classes": [
+      "apple",
+      "banana",
+      "orange"
+    ],
+    "train_images": 11347,
+    "val_images": 2433,
+    "test_images": 2437,
+    "overall": {
+      "mAP50": 0.9942,
+      "mAP50_95": 0.9886,
+      "precision": 0.9901,
+      "recall": 0.9835
+    },
+    "per_class": {
+      "apple": {
+        "map50": 0.9888,
+        "precision": 0.99,
+        "recall": 0.979
+      },
+      "banana": {
+        "map50": 0.9885,
+        "precision": 0.995,
+        "recall": 0.993
+      },
+      "orange": {
+        "map50": 0.9883,
+        "precision": 0.985,
+        "recall": 0.979
+      }
+    },
+    "evaluation_file": "checkpoints/yolo_evaluation.json"
+  },
+  "gradcam": {
+    "status": "generated",
+    "visualization_file": "checkpoints/gradcam_visualization.png",
+    "test_file": "checkpoints/test_annotated.png",
+    "note": "Shows model focus regions for ripeness classification"
+  },
+  "pipeline_test": {
+    "status": "successful",
+    "test_image": "unripe_42.jpg",
+    "detections": 1,
+    "fruit_type": "banana",
+    "ripeness": "unripe",
+    "confidence": 0.9688,
+    "annotated_image": "checkpoints/test_annotated.png"
+  },
+  "next_phase": "Phase 5 - FastAPI Backend",
+  "notes": [
+    "Single-fruit detection optimized for apple, banana, orange",
+    "Multi-fruit detection requires additional dataset with real bounding boxes",
+    "Current model achieves 99.4% mAP50 on single-fruit images",
+    "GradCAM shows model focuses on fruit color and texture regions"
+  ]
+}

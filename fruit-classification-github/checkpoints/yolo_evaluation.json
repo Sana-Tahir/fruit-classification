@@ -1,0 +1,15 @@
+{
+  "model": "YOLOv11n",
+  "dataset": "Core 3 (apple, banana, orange)",
+  "overall": {
+    "mAP50": 0.9942062886546225,
+    "mAP50-95": 0.9885549384888104,
+    "precision": 0.9900847646421133,
+    "recall": 0.9835468540619655
+  },
+  "classes": {
+    "apple": {},
+    "banana": {},
+    "orange": {}
+  }
+}
